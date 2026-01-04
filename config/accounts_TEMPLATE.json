@@ -1,0 +1,40 @@
+{
+    "accounts": [
+        {
+            "id": "FTMO_001",
+            "broker": "FTMO",
+            "server": "FTMO-Demo",
+            "login": 12345678,
+            "password": "YOUR_PASSWORD_HERE",
+            "risk_percent": 1.0,
+            "enabled": true
+        },
+        {
+            "id": "FTMO_002",
+            "broker": "FTMO",
+            "server": "FTMO-Demo",
+            "login": 87654321,
+            "password": "YOUR_PASSWORD_HERE",
+            "risk_percent": 1.0,
+            "enabled": false
+        },
+        {
+            "id": "THE5ERS_001",
+            "broker": "The5ers",
+            "server": "The5ers-Server",
+            "login": 11111111,
+            "password": "YOUR_PASSWORD_HERE",
+            "risk_percent": 0.8,
+            "enabled": false
+        },
+        {
+            "id": "FUNDERPRO_001",
+            "broker": "FunderPro",
+            "server": "FunderPro-Server",
+            "login": 22222222,
+            "password": "YOUR_PASSWORD_HERE",
+            "risk_percent": 1.0,
+            "enabled": false
+        }
+    ]
+}

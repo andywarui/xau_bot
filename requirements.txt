@@ -1,0 +1,22 @@
+# XAUUSD Failed Breakout Trading Bot
+# Dependencies
+
+# Core Dependencies
+MetaTrader5>=5.0.45
+pandas>=2.0.0
+numpy>=1.24.0
+
+# HTTP requests (for news API)
+requests>=2.31.0
+
+# Encryption
+cryptography>=41.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Scheduling
+schedule>=1.2.0
+
+# Optional: For better terminal output
+colorama>=0.4.6

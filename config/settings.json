@@ -1,0 +1,65 @@
+{
+    "strategy": {
+        "symbol": "XAUUSD",
+        "timeframe": "H1",
+        "breakout_buffer": 3.0,
+        "sl_buffer": 3.0,
+        "max_candles_to_reclaim": 2,
+        "atr_period": 14
+    },
+    
+    "session": {
+        "start_hour_gmt": 8,
+        "end_hour_gmt": 21,
+        "no_trade_last_hour": true
+    },
+    
+    "risk": {
+        "max_daily_loss_percent": 4.0,
+        "daily_loss_warning_percent": 3.0,
+        "max_overall_drawdown_percent": 8.0,
+        "overall_drawdown_warning_percent": 6.0,
+        "max_trades_per_day": 2,
+        "default_risk_percent": 1.0
+    },
+    
+    "trailing": {
+        "breakeven_atr_multiple": 1.0,
+        "trail_trigger_atr_multiple": 1.5,
+        "trail_distance_atr_multiple": 1.5,
+        "trail_step_atr_multiple": 0.5
+    },
+    
+    "humanization": {
+        "enabled": true,
+        "entry_delay_min_seconds": 3,
+        "entry_delay_max_seconds": 45,
+        "inter_account_delay_min_seconds": 5,
+        "inter_account_delay_max_seconds": 30,
+        "lot_variation_percent": 5,
+        "sl_variation_min": 1.0,
+        "sl_variation_max": 2.5,
+        "tp_variation_min": 2.0,
+        "tp_variation_max": 5.0,
+        "skip_trade_probability": 0.10
+    },
+    
+    "news": {
+        "enabled": true,
+        "high_impact_blackout_minutes": 30,
+        "medium_impact_blackout_minutes": 15,
+        "currencies_to_watch": ["USD"]
+    },
+    
+    "mt5": {
+        "path": "C:/Program Files/MetaTrader 5/terminal64.exe",
+        "magic_number": 123456,
+        "slippage": 20
+    },
+    
+    "logging": {
+        "log_dir": "logs",
+        "console_output": true,
+        "file_output": true
+    }
+}

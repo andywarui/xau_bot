@@ -1,0 +1,12 @@
+{
+    "recommendations": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.debugpy",
+        "ms-python.black-formatter",
+        "njpwerner.autodocstring",
+        "visualstudioexptteam.vscodeintellicode",
+        "eamodio.gitlens",
+        "gruntfuggly.todo-tree"
+    ]
+}
